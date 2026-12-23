@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	github.com/a-h/templ v0.3.1118
 	github.com/adrg/strutil v0.3.1
-	github.com/go-viper/mapstructure/v2 v2.5.0
+	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/kodehat/favifetch v0.4.1
 	github.com/kodehat/livereload v0.1.1
 	github.com/prometheus/client_golang v1.25.0
